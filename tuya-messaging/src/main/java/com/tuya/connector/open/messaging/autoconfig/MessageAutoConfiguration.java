@@ -32,13 +32,13 @@ public class MessageAutoConfiguration {
             tuyaMessageDataSource.setUrl(messageProperties.getUrl());
         }
         if (StringUtils.isEmpty(tuyaMessageDataSource.getAk())) {
-            tuyaMessageDataSource.setUrl(messageProperties.getAk());
+            tuyaMessageDataSource.setAk(messageProperties.getAk());
         }
         if (StringUtils.isEmpty(tuyaMessageDataSource.getSk())) {
-            tuyaMessageDataSource.setUrl(messageProperties.getSk());
+            tuyaMessageDataSource.setSk(messageProperties.getSk());
         }
         if (StringUtils.isEmpty(tuyaMessageDataSource.getSubNameSuffix())) {
-            tuyaMessageDataSource.setUrl(messageProperties.getSubNameSuffix());
+            tuyaMessageDataSource.setSubNameSuffix(messageProperties.getSubNameSuffix());
         }
         return new TuyaMessageDispatcher(tuyaMessageDataSource);
     }
